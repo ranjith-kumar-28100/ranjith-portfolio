@@ -1,0 +1,184 @@
+%-------------------------
+% ATS-Optimized Resume in LaTeX -- Senior Software Engineer, AI Applications & Agentic Systems
+% Based on Jake Gutierrez / sb2nov template (MIT License)
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-7pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure generated PDF is machine readable / ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[1]{
+  \vspace{-2pt}\item
+    #1\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\Huge \scshape Ranjith Kumar G} \\
+    \vspace{4pt}
+    \textbf{{\Large Senior Software Engineer -- AI Applications \& Agentic Systems}} \\
+    \vspace{4pt}
+    \small
+    \raisebox{-0.1\height}\faMapMarker\ Bengaluru, Karnataka ~
+    \href{mailto:ranjithkumar28100@gmail.com}{\raisebox{-0.2\height}\faEnvelope\ \underline{ranjithkumar28100@gmail.com}} \\
+    \href{https://www.linkedin.com/in/ranjith-kumar-govindarajan-1aa707173/}{\raisebox{-0.2\height}\faLinkedin\ \underline{linkedin.com/in/ranjith-kumar-govindarajan}}  ~
+    \href{https://github.com/ranjith-kumar-28100}{\raisebox{-0.2\height}\faGithub\ \underline{github.com/ranjith-kumar-28100}}
+\end{center}
+
+%-----------SUMMARY-----------
+\section{SUMMARY}
+Software engineer with 5.5+ years building Python back ends and AI-powered products, including multi-agent, RAG, and LLM applications with evaluation, safety controls, and enterprise integrations.
+
+%-----------TECHNICAL SKILLS-----------
+\section{TECHNICAL SKILLS}
+\noindent
+\small
+\textbf{Backend:} Python (Advanced), SQL, FastAPI, SQLAlchemy, Pydantic, REST APIs, OAuth, Power Automate, Docker, Git\\
+\textbf{Frontend:} TypeScript, JavaScript, React, Next.js, Streamlit \quad \textbf{AI-Assisted Coding:} GitHub Copilot, Claude Code\\
+\textbf{GenAI \& Agents:} Google ADK, Gemini, LangGraph, LangChain, MCP, A2A, RAG, OpenAI, Claude\\
+\textbf{Microsoft AI:} Microsoft Foundry, Microsoft Agent Framework, Azure OpenAI, Copilot Studio, Document Intelligence\\
+\textbf{Data \& Search:} PostgreSQL, Azure SQL, Redis, Qdrant, Azure AI Search, Embeddings, Databricks, Pandas, Blob Storage\\
+\textbf{Evaluation \& ML:} LLM Evaluation, RAGAS, MLflow, PyTorch, scikit-learn, HuggingFace Transformers, SHAP, OR-Tools\\
+\textbf{Cloud \& DevOps:} AWS, CI/CD (Azure DevOps), Azure Container Apps, Container Registry, App Service, Key Vault\par
+\normalsize
+
+%-----------EXPERIENCE-----------
+\section{PROFESSIONAL EXPERIENCE}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+  {Xebia IT Architects India Private Limited}{December 2025 -- Present}
+  {Senior Consultant -- Data \& AI}{Bengaluru, Karnataka}
+    \resumeItemListStart
+      \resumeItem{Building a full-stack multi-agent platform (Python, FastAPI, LangGraph, React, TypeScript, Azure SQL) that plans timetables and registration for a multi-campus UAE institution; 260+ API endpoints and 8,300+ tests.}
+      \resumeItem{Engineered its CP-SAT timetabling agent with parallel per-campus solves: on a real term, placed 93.9\% of sections with 0 clashes or teacher overloads and 59\% fewer sections without a room than the manual plan.}
+      \resumeItem{Handled agent state and safety: stale upstream data blocks dependent stages, answers with unsupported figures are rejected, AI timeouts fall back without stopping a run, and three-tier human sign-off gates every plan.}
+      \resumeItem{Built an LLM pipeline on Azure Container Apps classifying 300K+ purchase orders and invoices; selected models via expert-reviewed benchmarks, cut inference spend 55\% with rules and dedup and batch time 60\% with concurrency.}
+    \resumeItemListEnd
+
+\resumeSubheading
+  {V-Align Technologies Private Limited}{April 2025 -- December 2025}
+  {Senior AI/ML Software Engineer}{Bengaluru, Karnataka}
+    \resumeItemListStart
+      \resumeItem{Architected a multi-tenant enterprise RAG assistant (LangChain, Qdrant, Docling OCR) with hybrid vector + keyword retrieval, semantic chunking, and OAuth-based ingestion from Google Drive and Zoho WorkDrive.}
+      \resumeItem{Raised answer faithfulness to 0.85+ and cut latency with async retrieval and serving, Redis-backed memory, web-search grounding, and OpenAI-to-Claude fallback for zero-downtime serving.}
+    \resumeItemListEnd
+
+\resumeSubheading
+  {Saviynt India Private Limited}{August 2024 -- March 2025}
+  {Data Scientist}{Bengaluru, Karnataka}
+    \resumeItemListStart
+      \resumeItem{Designed Isolation Forest anomaly detection for identity security, flagging 250+ anomalous access events per week.}
+      \resumeItem{Built a text-to-SQL system (Llama 3.3, Qdrant) with self-correcting retries; 76\% accuracy on real user queries.}
+    \resumeItemListEnd
+
+\resumeSubheading
+  {Tata Consultancy Services}{May 2021 -- August 2024}
+  {Systems Engineer}{Bengaluru, Karnataka}
+    \resumeItemListStart
+      \resumeItem{Built a manufacturing knowledge copilot (RAG on Azure AI Search, GPT-4o, FastAPI on App Service) serving 500+ shop-floor users daily with streamed, cited answers; improved retrieval precision with domain-specific indexes.}
+      \resumeItem{Saved 20\% Azure compute cost by forecasting VM utilization (Random Forest, 0.86 R\textsuperscript{2}) to drive right-sizing.}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------PROJECT-----------
+\section{OPEN-SOURCE PROJECT}
+\resumeSubHeadingListStart
+\resumeProjectHeading
+  {\textbf{Precedent -- Agent with Long-Term Memory} {\small (FastAPI, React, TypeScript, PostgreSQL) $|$ \href{https://github.com/ranjith-kumar-28100/precedent}{\underline{GitHub}}}}
+    \resumeItemListStart
+      \resumeItem{Built a full-stack procurement agent with persistent, vendor-scoped memory, cited evidence, and tool-call traces.}
+      \resumeItem{Designed a closed-loop evaluation; in simulation, the agent captured 91\% of achievable savings vs.\ 43\% without memory.}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------
+\section{EDUCATION}
+\resumeSubHeadingListStart
+\resumeSubheading
+  {Hindustan Institute of Technology and Science}{July 2017 -- April 2021}
+  {Bachelor of Technology (B.Tech), Computer Science and Engineering -- CGPA: 9.2/10.0}{Chennai, Tamil Nadu}
+\resumeSubHeadingListEnd
+
+%-----------CERTIFICATIONS & ACHIEVEMENTS-----------
+\section{CERTIFICATIONS \& ACHIEVEMENTS}
+\noindent
+\small
+\textbf{Certifications:} Google Cloud Certified Partner Specialist: Gemini Enterprise Agent Development; Claude Certified Architect -- Professional; Databricks GenAI Engineer Associate; Azure AI-102, DP-100\\
+\textbf{Achievements:} Hack With Bangalore 4.0 finals shortlist; Notebooks Master on \href{https://www.kaggle.com/granjithkumar}{\underline{Kaggle}}; 5-star Python on \href{https://www.hackerrank.com/profile/ranjithkumar28}{\underline{HackerRank}}
+
+\end{document}

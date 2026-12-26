@@ -74,7 +74,7 @@ The form then asks for the visitor's email, so you can just hit reply. The free 
 | `src/vendor.js`, `src/icons.js` | Sources for the bundle and the icons |
 | `src/skill-icons/` | Icons for skills that the icon packages above do not cover |
 | `src/logos/` | Logos of past employers, from their own sites |
-| `src/resume.tex` | LaTeX source of the resume. Not in git, because it has a phone number |
+| `src/resume.tex` | LaTeX source of `public/resume.pdf` |
 | `art/` | Blender scripts that render the artwork |
 
 To rebuild the libraries or icons, run `npm install`, then `npm run build:vendor` or `npm run build:icons`.

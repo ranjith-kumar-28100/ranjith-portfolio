@@ -5,5 +5,3 @@ art/*.jpg
 .playwright-mcp/
 .wrangler/
 .dev.vars*
-# Has a phone number, so it stays on this computer
-src/resume.tex
