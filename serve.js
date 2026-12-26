@@ -1,6 +1,6 @@
 // A tiny local server with no dependencies: http://localhost:3000
 const http=require('http'),fs=require('fs'),path=require('path'),root=path.join(__dirname,'public');
-const T={'.html':'text/html; charset=utf-8','.js':'text/javascript','.css':'text/css','.jpg':'image/jpeg','.webp':'image/webp','.png':'image/png','.pdf':'application/pdf','.woff2':'font/woff2'};
+const T={'.html':'text/html; charset=utf-8','.js':'text/javascript','.css':'text/css','.txt':'text/plain','.xml':'application/xml','.ico':'image/x-icon','.jpg':'image/jpeg','.webp':'image/webp','.png':'image/png','.pdf':'application/pdf','.woff2':'font/woff2'};
 // Rebuild when content.json was saved after the last build, so a refresh shows the edit. A broken file keeps the last good page.
 const at=f=>{try{return fs.statSync(f).mtimeMs}catch{return 0}};
 const fresh=()=>{if(at(path.join(__dirname,'content.json'))<=at(path.join(root,'index.html')))return;try{require('child_process').execFileSync(process.execPath,[path.join(__dirname,'build.js')],{stdio:'pipe'});console.log('Rebuilt from content.json')}catch(e){console.error('content.json was not applied: '+((String(e.stderr).match(/^\w*Error:.*$/m)||[])[0]||e.message))}};

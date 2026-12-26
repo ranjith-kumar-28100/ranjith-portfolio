@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ranjithkumarg.pages.dev/sitemap.xml
