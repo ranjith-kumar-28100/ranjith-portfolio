@@ -1,5 +1,7 @@
 # Ranjith Kumar G, portfolio
 
+Live at **https://ranjithkumarg.pages.dev**
+
 A static site: plain HTML, CSS and JavaScript, with no framework. An optional Cloudflare Worker lets the Ask box answer with a small open LLM; without it, the Ask box uses keyword search.
 
 ## Run it
@@ -34,9 +36,9 @@ Upload the `public` folder to any static host.
 
     npx wrangler login
     npm run dev:ai    # local site using the real models (needs the login, uses your free allowance)
-    npm run deploy    # builds and publishes the site and the Worker
+    npm run deploy    # builds and publishes the Worker, then the site at ranjithkumarg.pages.dev
 
-How it works: `bge-small-en-v1.5` turns the question into a vector, exact inner-product search (the same ranking as FAISS `IndexFlatIP`) is merged with keyword search, and `granite-4.0-h-micro` writes a short cited answer from the top 5 matches. If the model fails or the free daily allowance runs out, the page falls back to keyword search.
+How it works: `bge-small-en-v1.5` turns the question into a vector, exact inner-product search (the same ranking as FAISS `IndexFlatIP`) is merged with keyword search, and `gemma-4-26b-a4b-it` writes a short cited answer from the top 5 matches. If the model fails or the free daily allowance runs out, the page falls back to keyword search.
 
 The limit is 10 questions a minute per visitor (`wrangler.jsonc`). Uploading only the `public` folder, as below, gives you the keyword version. Run `npm test` to test the Worker.
 
@@ -72,6 +74,7 @@ The form then asks for the visitor's email, so you can just hit reply. The free 
 | `public/vendor.js` | three.js and Motion, bundled |
 | `public/*.jpg` | Artwork. Each picture has a `_z` depth map |
 | `src/vendor.js`, `src/icons.js` | Sources for the bundle and the icons |
+| `pages/` | Settings for the public address. Passes `/api/*` on to the Worker |
 | `src/skill-icons/` | Icons for skills that the icon packages above do not cover |
 | `src/logos/` | Logos of past employers, from their own sites |
 | `src/resume.tex` | LaTeX source of `public/resume.pdf` |

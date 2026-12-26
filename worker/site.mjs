@@ -5,7 +5,7 @@ import content from '../content.json' with {type:'json'};
 import buildDocs from '../public/docs.js';
 import Engine from '../public/search.js';
 
-export const EMBED='@cf/baai/bge-small-en-v1.5',LLM='@cf/ibm-granite/granite-4.0-h-micro';
+export const EMBED='@cf/baai/bge-small-en-v1.5',LLM='@cf/google/gemma-4-26b-a4b-it'; // smaller models invented facts in testing
 export const TOP=5,MIN_SCORE=.42,MAX_Q=300,MAX_BODY=2000;
 const docs=buildDocs(content);
 export const embedText=d=>`${d.title}. ${d.text} ${d.tags||''}`;
@@ -71,7 +71,7 @@ async function ask(req,env){
   try{
     const v=await embed(env.AI,q),hits=hybrid(index,v,q);
     if(!hits.length)return json({hits:[]});
-    const stream=await env.AI.run(LLM,{messages:prompt(q,hits),stream:true,max_tokens:220,temperature:.2});
+    const stream=await env.AI.run(LLM,{messages:prompt(q,hits),stream:true,max_tokens:220,temperature:0,chat_template_kwargs:{enable_thinking:false}});
     return new Response(stream,{headers:{'content-type':'text/event-stream','cache-control':'no-store','x-hits':JSON.stringify(hits.map(h=>({i:h.i,s:+h.s.toFixed(3)})))}});
   }catch(e){
     console.error(JSON.stringify({message:'ask failed',error:String(e?.message||e)}));
