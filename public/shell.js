@@ -17,6 +17,7 @@ function buildPage(c){
 <meta name="theme-color" content="#0b0514">
 <meta name="description" content="${e(about)}">
 <meta name="author" content="${e(c.name)}">
+<meta name="google-site-verification" content="zaxEUUY-InS3d5-CMioXLGQwtmRh-CxuU44CoM7YJXc">
 <link rel="canonical" href="${e(url)}">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
